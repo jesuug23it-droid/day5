@@ -1,0 +1,62 @@
+.App {
+  text-align: center;
+  font-family: Arial, sans-serif;
+  padding: 30px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.form {
+  margin-bottom: 30px;
+}
+
+.form input {
+  padding: 8px;
+  margin: 0 5px;
+  width: 150px;
+}
+
+.form button {
+  padding: 8px 16px;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  color:black;
+  gap: 20px;
+  justify-content: center;
+}
+
+.student-card {
+  background-color: #f0f0f0;
+  padding: 20px;
+  width: 200px;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.student-card h3 {
+  margin: 0 0 10px;
+}
+
+.student-card p {
+  margin: 0 0 15px;
+}
+
+.delete-btn {
+  background-color: #ff4d4d;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.delete-btn:hover {
+  background-color: #e60000;
+}
